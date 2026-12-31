@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+.venv/
+.pytest_cache/
+/runs/
+/approach_monitor/runs/
+/README.md
+/VIDEO_TRANSCRIPT.md
+/Winter Capstone Project'26.pdf
